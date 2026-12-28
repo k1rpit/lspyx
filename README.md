@@ -1,4 +1,4 @@
-# lspyx V0.1.0
+# lspyx V0.1.1
 **`lspyx`** -> ls, python, chmod +x.
 
 **`lspyx`** -> A clean, strict alternative to ls written in Python / Чистая и строгая альтернатива ls, написанная на Python
