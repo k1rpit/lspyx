@@ -69,9 +69,9 @@ class LsPy:
 
                 for path in self.PATH.iterdir():
                     if path.is_dir():
-                        print(f'\033[34m{path}\033[0m Size:\t{path.stat().st_size} Mode:\t{stat.filemode(path.stat().st_mode)} Uid:\t{path.stat().st_uid} Gid:\t{path.stat().st_gid}',end='\n')
+                        print(f'\033[34m{path}\033[0m Size:{path.stat().st_size} Mode:{stat.filemode(path.stat().st_mode)} Uid:{path.stat().st_uid} Gid:{path.stat().st_gid}',end='\n')
                     else:
-                        print(path,f'Size:\t{path.stat().st_size} Mode:\t{stat.filemode(path.stat().st_mode)} Uid:\t{path.stat().st_uid} Gid:\t{path.stat().st_gid}',end='\n')
+                        print(path,f'Size:{path.stat().st_size} Mode:{stat.filemode(path.stat().st_mode)} Uid:{path.stat().st_uid} Gid:{path.stat().st_gid}',end='\n')
                 print('\n')
 
             else:
